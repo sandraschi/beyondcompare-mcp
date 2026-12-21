@@ -27,10 +27,10 @@
     "type": "python",
     "entry_point": "src/beyondcompare_mcp/server.py",
     "mcp_config": {
-      "command": "python",
-      "args": ["-m", "beyondcompare_mcp"],
+      "command": "uv",
+      "args": ["run", "--directory", "${__dirname}", "python", "-m", "beyondcompare_mcp"],
       "env": {
-        "PYTHONPATH": "${__dirname}",
+        "PYTHONPATH": "${__dirname}/src",
         "BEYOND_COMPARE_PATH": "${user_config.beyond_compare_path}",
         "BC_SCRIPTS_DIR": "${user_config.scripts_directory}",
         "LOG_LEVEL": "${user_config.log_level}",
